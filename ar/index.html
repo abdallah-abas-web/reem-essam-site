@@ -1,0 +1,197 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>الرئيسية | Reem Essam</title><style>@font-face{font-family:'Open Sauce Sans';font-weight:300;font-style:normal;font-display:swap;src:url(../assets/fonts/open-sauce-sans-latin-300-normal.woff2) format('woff2')}@font-face{font-family:'Open Sauce Sans';font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/open-sauce-sans-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Open Sauce Sans';font-weight:500;font-style:normal;font-display:swap;src:url(../assets/fonts/open-sauce-sans-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Open Sauce Sans';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/open-sauce-sans-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Open Sauce Sans';font-weight:700;font-style:normal;font-display:swap;src:url(../assets/fonts/open-sauce-sans-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Cairo';font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/cairo-arabic-400-normal.woff2) format('woff2')}@font-face{font-family:'Cairo';font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/cairo-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Cairo';font-weight:500;font-style:normal;font-display:swap;src:url(../assets/fonts/cairo-arabic-500-normal.woff2) format('woff2')}@font-face{font-family:'Cairo';font-weight:500;font-style:normal;font-display:swap;src:url(../assets/fonts/cairo-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Cairo';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/cairo-arabic-600-normal.woff2) format('woff2')}@font-face{font-family:'Cairo';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/cairo-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Cairo';font-weight:700;font-style:normal;font-display:swap;src:url(../assets/fonts/cairo-arabic-700-normal.woff2) format('woff2')}@font-face{font-family:'Cairo';font-weight:700;font-style:normal;font-display:swap;src:url(../assets/fonts/cairo-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-weight:600;font-style:italic;font-display:swap;src:url(../assets/fonts/cormorant-garamond-latin-600-italic.woff2) format('woff2')}
+:root{--pink:#b83b6e;--pink-d:#93295a;--pink-x:#7c1f47;--blush:#faf1f5;--rose:#efd7e2;--ink:#241418;--mute:#8a767f;--line:#f0e2e8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sauce Sans',Cairo,sans-serif;color:var(--ink);background:#fff;line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased}
+html[lang=ar] body{font-family:Cairo,'Open Sauce Sans',sans-serif}
+h1,h2,h3{font-family:Cairo,'Open Sauce Sans',sans-serif;font-weight:700;line-height:1.35;color:var(--ink)}
+html[lang=en] h1,html[lang=en] h2{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:-.01em}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+img{max-width:100%}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:105px 0}
+.eyebrow{display:block;color:var(--pink);font-weight:700;font-size:15px;margin-bottom:14px}
+html[lang=en] .eyebrow{letter-spacing:2.5px;text-transform:uppercase;font-size:12px;font-weight:600}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:16px}
+.sub2{color:var(--mute);max-width:560px;font-size:16px}
+.btn{display:inline-block;background:var(--pink);color:#fff;padding:15px 36px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit;box-shadow:0 16px 32px -14px rgba(184,59,110,.5);transition:transform .25s,background .25s}
+.btn:hover{background:var(--pink-d);transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--pink-d);border:1.5px solid var(--rose);box-shadow:none}
+.btn.ghost:hover{border-color:var(--pink);background:var(--blush)}
+.btn.white{background:#fff;color:var(--pink-d);box-shadow:0 16px 32px -14px rgba(0,0,0,.35)}
+.btn.white:hover{background:var(--blush)}
+.btn svg{width:18px;height:18px;vertical-align:-3px;margin-inline-end:8px}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 4vw;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav ul{display:flex;list-style:none;gap:26px}
+.nav ul a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;transition:color .2s}
+.nav ul a:hover{color:var(--pink-d)}
+.nav .btn{padding:11px 24px;font-size:14px}
+.logo{display:inline-flex;align-items:center;padding:2px 0}
+.logo img{height:44px}
+.navr{display:flex;align-items:center;gap:12px}
+.lang{border:1.5px solid var(--rose);background:#fff;color:var(--pink-d);border-radius:99px;padding:8px 18px;font:inherit;cursor:pointer;font-size:13.5px;font-weight:600}
+.lang:hover{border-color:var(--pink)}
+.burger{width:44px;height:44px;border-radius:14px;border:1.5px solid var(--rose);background:#fff;display:grid;place-content:center;gap:5px;cursor:pointer;padding:0}
+.burger i{display:block;width:20px;height:2px;background:var(--pink-d);border-radius:2px}
+.scrim{position:fixed;inset:0;background:rgba(36,10,22,.45);opacity:0;pointer-events:none;transition:.3s;z-index:40}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;inset-inline-start:0;width:min(330px,84vw);background:#fff;z-index:50;padding:24px;display:flex;flex-direction:column;gap:4px;box-shadow:0 0 60px rgba(0,0,0,.22);transition:transform .35s cubic-bezier(.2,.8,.2,1);transform:translateX(-106%);overflow:auto}
+[dir=rtl] .drawer{transform:translateX(106%)}
+.drawer.on,[dir=rtl] .drawer.on{transform:none}
+.drawer .dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.drawer .dh .logo img{height:38px}
+.drawer .x{background:none;border:0;font-size:30px;color:var(--pink-d);cursor:pointer;line-height:1}
+.drawer a.l{color:var(--ink);text-decoration:none;padding:13px 4px;border-bottom:1px solid var(--blush);font-size:16.5px;font-weight:500}
+.drawer a.l:hover{color:var(--pink-d)}
+.drawer .lang{margin:18px 0 10px;align-self:flex-start}
+
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;margin-top:-76px;padding-top:76px}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% center}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.82),rgba(255,255,255,.6) 55%,rgba(255,255,255,.82))}
+.hero .in{position:relative;z-index:2;max-width:780px;padding:60px 24px}
+.tag{display:inline-block;border:1px solid var(--pink);color:var(--pink-d);border-radius:99px;padding:8px 22px;font-size:13.5px;font-weight:600;background:rgba(255,255,255,.75)}
+.hero h1{font-size:clamp(44px,6.6vw,80px);line-height:1.18;margin:26px 0 20px}
+.hero p.sub{color:#5c4a53;max-width:540px;margin:0 auto;font-size:17px}
+.hero .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
+.stats div{padding:36px 12px;text-align:center}
+.stats div+div{border-inline-start:1px solid var(--line)}
+.stats b{display:block;font-size:clamp(26px,3vw,36px);font-weight:700;color:var(--pink);line-height:1.2}
+.stats span{color:var(--mute);font-size:14px}
+
+/* about split */
+.split{display:grid;grid-template-columns:.92fr 1.08fr;gap:72px;align-items:center}
+.ph{aspect-ratio:4/5;border-radius:220px 220px 26px 26px;background:linear-gradient(165deg,var(--blush),var(--rose));border:1px solid var(--rose);display:grid;place-content:center;color:var(--pink-d);font-size:15px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chip{background:var(--blush);color:var(--pink-d);padding:7px 18px;border-radius:99px;font-size:13.5px;font-weight:500;border:1px solid var(--rose)}
+.tlink{display:inline-block;margin-top:26px;color:var(--pink-d);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--rose);padding-bottom:2px}
+.tlink:hover{border-color:var(--pink)}
+
+/* numbered specialties */
+.specs{border-top:1px solid var(--line)}
+.spec{display:grid;grid-template-columns:64px 1fr auto;gap:28px;align-items:center;padding:32px 0;border-bottom:1px solid var(--line)}
+.spec .num{font-size:24px;font-weight:700;color:var(--pink)}
+html[lang=en] .spec .num{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:30px}
+.spec h3{font-size:20px;margin-bottom:2px}
+.spec p{color:var(--mute);font-size:14.5px;line-height:1.7}
+.spec .tg{font-size:12.5px;color:var(--mute);border:1px solid var(--line);padding:6px 16px;border-radius:99px;white-space:nowrap}
+
+/* quote band */
+.qband{background:var(--blush);text-align:center;padding:110px 24px}
+.qband .qm{font-size:64px;color:var(--pink);line-height:.4;display:block;margin-bottom:26px;font-family:'Cormorant Garamond',serif}
+.qband blockquote{font-size:clamp(25px,3.2vw,37px);font-weight:700;line-height:1.65;max-width:800px;margin:0 auto;font-family:Cairo,'Open Sauce Sans',sans-serif}
+html[lang=en] .qband blockquote{font-family:'Cormorant Garamond',serif;font-weight:600}
+.qband .who2{margin-top:26px;color:var(--mute);font-size:14.5px}
+.qband .who2 b{color:var(--pink-d)}
+
+/* service cards */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:52px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px 26px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--rose);box-shadow:0 24px 44px -22px rgba(184,59,110,.22)}
+.card .ic{width:48px;height:48px;border-radius:14px;background:var(--blush);border:1px solid var(--rose);display:grid;place-content:center;margin-bottom:20px;color:var(--pink-d)}
+.card .ic svg{width:22px;height:22px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{color:var(--mute);font-size:14px;line-height:1.7}
+
+/* prices */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px}
+.price{font-size:38px;font-weight:700;color:var(--pink);margin:14px 0 6px}
+.price small{font-size:14px;color:var(--mute);font-weight:500}
+.pk{list-style:none;padding:0;margin:16px 0 26px;color:var(--mute);font-size:14.5px}
+.pk li{padding:7px 0;border-top:1px dashed var(--line)}
+.pk li:first-child{border-top:0}
+.card.hl{background:linear-gradient(155deg,var(--pink),var(--pink-x));border:0;color:#fff;position:relative}
+.card.hl h3,.card.hl .price{color:#fff}
+.card.hl .price small{color:rgba(255,255,255,.75)}
+.card.hl .pk{color:rgba(255,255,255,.85)}
+.card.hl .pk li{border-color:rgba(255,255,255,.25)}
+.card.hl .btn{width:100%;text-align:center}
+.badge{position:absolute;top:18px;inset-inline-end:18px;background:rgba(255,255,255,.18);color:#fff;font-size:12px;font-weight:600;padding:5px 14px;border-radius:99px}
+
+/* testimonials */
+.tcard .qm{font-size:44px;color:var(--pink);line-height:.5;display:block;margin-bottom:20px;font-family:'Cormorant Garamond',serif}
+.tcard p{color:#4c3d45;font-size:15px}
+.twho{display:flex;align-items:center;gap:12px;margin-top:22px}
+.av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--blush));border:1px dashed var(--pink)}
+.twho b{font-size:14.5px}
+
+/* blog */
+.post .im{aspect-ratio:16/10;border-radius:16px;background:linear-gradient(150deg,var(--blush),var(--rose));border:1px solid var(--rose);margin-bottom:18px}
+.post{padding:26px}
+.post h3{font-size:17px}
+
+/* faq */
+.q{border-top:1px solid var(--line)}
+.q:last-child{border-bottom:1px solid var(--line)}
+.q summary{cursor:pointer;font-weight:600;font-size:16.5px;padding:22px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.q summary::after{content:"+";color:var(--pink);font-size:24px;font-weight:400;line-height:1}
+.q[open] summary::after{content:"\\2212"}
+.q p{padding:0 0 22px;color:var(--mute);font-size:15px;max-width:640px}
+
+/* booking band */
+.band{background:linear-gradient(150deg,var(--pink) 0%,var(--pink-x) 100%);color:#fff;text-align:center;padding:110px 24px}
+.band h2{color:#fff;margin-bottom:14px}
+.band p{color:rgba(255,255,255,.85);max-width:480px;margin:0 auto 36px}
+.band .alt{margin-top:26px;font-size:14px;color:rgba(255,255,255,.75)}
+
+/* footer */
+footer{background:#000;color:#c9aeb9;text-align:center;padding:80px 24px 110px}
+footer .flogo{height:56px;margin-bottom:20px}
+footer .role{font-size:14.5px}
+footer .c2{margin-top:10px;font-size:13.5px;color:#8d7481}
+footer .fl{display:flex;gap:26px;justify-content:center;margin-top:26px}
+footer .fl a{color:#e3b9cb;text-decoration:none;font-size:14px;border-bottom:1px solid rgba(227,185,203,.35);padding-bottom:2px}
+footer .fl a:hover{color:#fff}
+
+.note{position:fixed;bottom:0;left:0;right:0;background:#fffbe8;color:#7a6410;text-align:center;font-size:13px;padding:7px;z-index:35;border-top:1px solid #efe4b8}
+
+/* legal pages */
+.page{padding:150px 0 90px;min-height:70vh}
+.page h2{margin-bottom:12px}
+.page h3{margin:30px 0 8px;font-size:19px}
+.page p{color:var(--mute);font-size:15px}
+.back{display:inline-block;margin-bottom:26px;color:var(--pink-d);text-decoration:none;font-weight:600;font-size:14.5px}
+
+@media(max-width:1024px){.grid4{grid-template-columns:repeat(2,1fr)}.split{gap:44px}}
+@media(max-width:860px){
+.nav ul{display:none}
+.nav .navr .btn,.nav .navr .lang{display:none}
+.logo img{height:38px}
+section{padding:78px 0}
+.split{grid-template-columns:1fr;gap:40px}
+.ph{max-width:420px}
+.grid3{grid-template-columns:1fr;max-width:440px;margin-inline:auto}
+.stats{grid-template-columns:repeat(2,1fr)}
+.stats div:nth-child(3){border-inline-start:0}
+.stats div:nth-child(n+3){border-top:1px solid var(--line)}
+.spec{grid-template-columns:48px 1fr;gap:18px}
+.spec .tg{display:none}
+.hero{min-height:84vh}
+footer .fl{flex-wrap:wrap;gap:18px}
+}
+@media(max-width:520px){.grid4{grid-template-columns:1fr}}
+
+.nav ul a.cur{color:var(--pink-d);border-bottom:2px solid var(--pink);padding-bottom:3px}
+.drawer a.l.cur{color:var(--pink-d);font-weight:700}
+footer .flogo{width:150px;height:auto}
+.page{padding:96px 24px 40px}
+.page .ph2{color:var(--mute);max-width:560px;margin:14px auto 0;font-size:16.5px;line-height:1.8}
+.phead{text-align:center;margin-bottom:56px}
+.phead .eyebrow{display:inline-block}
+.form{max-width:560px;margin:56px auto 0;text-align:start}
+.form label{display:block;font-size:14px;font-weight:600;margin:18px 0 8px}
+.form input,.form select,.form textarea{width:100%;box-sizing:border-box;padding:14px 16px;border:1.5px solid var(--rose);border-radius:14px;font-family:inherit;font-size:15px;color:var(--ink);background:#fff}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--pink)}
+.form textarea{min-height:110px;resize:vertical}
+.form .btn{width:100%;margin-top:26px;text-align:center}
+.band .btn{margin-top:8px}
+section .grid3,section .grid4{margin-top:44px}
+.specs{margin-top:0!important}
+</style></head><body><nav class="nav"><a class="logo" href="index.html"><img src="../assets/reem-logo-header.svg" alt="Reem Essam"></a><ul><li><a href="index.html" class="cur">الرئيسية</a></li><li><a href="about.html">من أنا</a></li><li><a href="specialties.html">التخصصات</a></li><li><a href="services.html">الخدمات</a></li><li><a href="prices.html">الأسعار</a></li><li><a href="stories.html">آراء العملاء</a></li><li><a href="blog.html">المدونة</a></li><li><a href="faq.html">الأسئلة الشائعة</a></li></ul><div class="navr"><button class="burger" id="bg" type="button" aria-label="Menu"><i></i><i></i><i></i></button><a class="lang" href="../en/index.html">English</a><a class="btn" href="booking.html">احجزي استشارة</a></div></nav><div class="scrim" id="sc"></div><aside class="drawer" id="dr"><div class="dh"><a class="logo" href="index.html"><img src="../assets/reem-logo-header.svg" alt="Reem Essam"></a><button class="x" id="dx" type="button" aria-label="Close">&times;</button></div><a class="l cur" href="index.html">الرئيسية</a><a class="l" href="about.html">من أنا</a><a class="l" href="specialties.html">التخصصات</a><a class="l" href="services.html">الخدمات</a><a class="l" href="prices.html">الأسعار</a><a class="l" href="stories.html">آراء العملاء</a><a class="l" href="blog.html">المدونة</a><a class="l" href="faq.html">الأسئلة الشائعة</a><a class="l" href="privacy.html">سياسة الخصوصية</a><a class="l" href="terms.html">الشروط والأحكام</a><a class="lang" href="../en/index.html">English</a><a class="btn" href="booking.html">احجزي استشارة</a></aside><header class="hero"><video autoplay muted loop playsinline preload="auto" poster="../assets/hero-poster.jpg" src="../assets/hero.mp4"></video><div class="ov"></div><div class="in"><span class="tag">أخصائية تغذية علاجية</span><h1>نمط حياة صحي يناسبك</h1><p class="sub">[نص تجريبي] خطة غذائية مصممة لك، بخطوات بسيطة ومتابعة مستمرة.</p><div class="row"><a class="btn" href="booking.html">احجزي استشارتك</a><a class="btn ghost" href="services.html">خدماتي</a></div></div></header><div class="w"><div class="stats rv"><div><b>00+</b><span>سنوات خبرة</span></div><div><b>000+</b><span>عميلة</span></div><div><b>0</b><span>شهادات معتمدة</span></div><div><b>0.0</b><span>تقييم العميلات</span></div></div></div><div class="qband"><span class="qm">&ldquo;</span><blockquote>الصحة الدائمة ليست حرماناً، بل حوار هادئ مع جسدك.</blockquote><div class="who2"><b>ريم عصام</b></div></div><div class="band"><div class="rv"><span class="eyebrow" style="color:rgba(255,255,255,.8)">حجز الاستشارات</span><h2>جاهزة تبدأ؟</h2><p>[نص تجريبي] أرسلي رسالة واتساب وسيتم تأكيد الموعد معك.</p><a class="btn white" href="booking.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>احجزي استشارتك</a><div class="alt">أو عبر الموقع: reemessam.com</div></div></div><footer><img class="flogo" src="../assets/reem-logo-footer.svg" alt="Reem Essam"><div class="role">أخصائية تغذية علاجية · reemessam.com</div><div class="c2">واتساب: [رقم] · إنستجرام: [حساب]</div><div class="fl"><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">الشروط والأحكام</a></div></footer><div class="note">معاينة تصميم: كل النصوص والأرقام تجريبية</div><script>const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("on")),{threshold:.12});document.querySelectorAll(".rv").forEach(e=>o.observe(e));const D=document.getElementById("dr"),S=document.getElementById("sc"),op=v=>{D.classList.toggle("on",v);S.classList.toggle("on",v)};document.getElementById("bg").onclick=()=>op(true);document.getElementById("dx").onclick=()=>op(false);S.onclick=()=>op(false);document.addEventListener("keydown",e=>e.key=="Escape"&&op(false));</script></body></html>
